@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Be Vietnam Pro", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Merriweather", Georgia, Cambria, "Times New Roman", serif;
+  --color-paper: #FAF8F5;
+  --color-paper-subtle: #F3EFE8;
+  --color-ink: #1F2421;
+  --color-ink-muted: #5C645E;
+  --color-line: #E8E4DD;
+  --color-forest: #1E4D40;
+  --color-forest-hover: #173D33;
+  --color-amber-accent: #D97706;
+  --color-amber-hover: #B45309;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E4DD;
+  box-shadow: 0 2px 12px -4px rgba(30, 77, 64, 0.05), 0 1px 3px rgba(31, 36, 33, 0.03);
+}
+
+.hover-lift {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -8px rgba(30, 77, 64, 0.1), 0 2px 6px rgba(31, 36, 33, 0.04);
+  border-color: #D9D2C7;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D9D2C7;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BEB5A7;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+}

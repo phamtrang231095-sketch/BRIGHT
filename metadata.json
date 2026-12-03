@@ -1,0 +1,6 @@
+{
+  "name": "Bút Nghiên — Quản lý Dạy thêm & Học tập Ngữ Văn",
+  "description": "Ứng dụng web quản lý dạy thêm, điểm danh, kho đề thi đa định dạng, luyện đề tập trung và chấm bài Ngữ Văn THCS–THPT chuẩn GDPT 2018 tích hợp AI gợi ý nhận xét.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
